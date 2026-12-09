@@ -1,0 +1,36 @@
+{
+  "dataset_rows": 137,
+  "features": [
+    "Destination",
+    "Start Year",
+    "Start Month",
+    "Start Day",
+    "End Year",
+    "End Month",
+    "End Day",
+    "Duration (days)",
+    "Traveler age",
+    "Traveler gender",
+    "Traveler nationality",
+    "Accommodation type",
+    "Transportation type"
+  ],
+  "models": {
+    "Accommodation cost": {
+      "mae": 601.5907657785335,
+      "rmse": 937.1380472308871,
+      "r2": 0.6476518677762406,
+      "train_rows": 92,
+      "test_rows": 24
+    },
+    "Transportation cost": {
+      "mae": 214.22819826481313,
+      "rmse": 347.2566860736166,
+      "r2": 0.6251028063467002,
+      "train_rows": 92,
+      "test_rows": 23
+    }
+  },
+  "destination_count": 59,
+  "landmark_model": "Not trained: landmark_images dataset was not supplied."
+}

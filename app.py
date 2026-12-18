@@ -41,7 +41,7 @@ from ui_theme import (
 )
 
 ROOT = Path(__file__).resolve().parent
-DATA = ROOT / "data" / "Travel details dataset.xls"
+DATA = ROOT / "data" / "TravelWise_AI_Cleaned_Data.csv"
 MODELS = ROOT / "models"
 
 NAV_OPTIONS = [
